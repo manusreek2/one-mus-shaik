@@ -142,6 +142,51 @@ html[data-theme="dark"] .toast{background:#f0f4fb;color:#182235}html[data-theme=
 @media(max-width:720px){.header{height:65px}.search{width:39px;height:39px;border-width:1px}.hero{padding-top:15px}.hero-panel{min-height:430px;border-radius:13px}.hero-copy{padding:37px 22px}.hero h1{letter-spacing:-2px}.benefits{margin-top:9px;padding:7px}.benefit{padding:8px 4px}.section{padding:29px 0}.categories{grid-template-columns:repeat(3,1fr);gap:8px}.category{padding:13px 5px}.category i{width:40px;height:40px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:clamp(145px,40vw,205px)}.info{padding:9px}.name{font-size:10px;min-height:30px}.editorial-card{height:235px}.deal{grid-template-columns:1fr}.deal-photo{height:220px;order:-1}.deal-copy{padding:25px 20px}.newsletter{padding:27px 20px}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:390px){.brand{font-size:18px}.hero h1{font-size:38px}.categories{grid-template-columns:repeat(2,1fr)}}
 
+
+/* Final dark-mode polish: consistent contrast across all marketplace surfaces. */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#101722;color:#edf2fb}
+html[data-theme="dark"] header{background:rgba(16,23,34,.94);border-bottom:1px solid #29364a}
+html[data-theme="dark"] .search,
+html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .category,
+html[data-theme="dark"] .product,
+html[data-theme="dark"] .review,
+html[data-theme="dark"] .filter,
+html[data-theme="dark"] .sort,
+html[data-theme="dark"] .empty{background:#1a2638;color:#edf2fb;border-color:#30415a}
+html[data-theme="dark"] .search input,
+html[data-theme="dark"] .sort{color:#edf2fb}
+html[data-theme="dark"] .search input::placeholder{color:#9aa9bf}
+html[data-theme="dark"] .benefit i{background:#263650;color:#f08b70;border:1px solid #354b68}
+html[data-theme="dark"] .category i{background:#302b36;color:#f08b70}
+html[data-theme="dark"] .filter{color:#c7d2e3}
+html[data-theme="dark"] .filter.active,
+html[data-theme="dark"] .filter:hover{background:#e8795e;border-color:#e8795e;color:#17202d}
+html[data-theme="dark"] .photo{background:#263348}
+html[data-theme="dark"] .tag{background:#2b3a50;color:#f1f5fb}
+html[data-theme="dark"] .tag.sale{background:#e8795e;color:#17202d}
+html[data-theme="dark"] .wish{background:#172235;color:#e6edf8}
+html[data-theme="dark"] .add{background:#26364d;color:#edf2fb;border-color:#40536d}
+html[data-theme="dark"] .add:hover{background:#e8795e;color:#17202d;border-color:#e8795e}
+html[data-theme="dark"] .cat,
+html[data-theme="dark"] .old,
+html[data-theme="dark"] .rating span,
+html[data-theme="dark"] .sub,
+html[data-theme="dark"] .benefit small{color:#a9b7ca}
+html[data-theme="dark"] .deal{background:#1c3154}
+html[data-theme="dark"] .deal-copy p{color:#c2cee2}
+html[data-theme="dark"] .time{background:#263b60;color:#edf2fb}
+html[data-theme="dark"] .newsletter{background:linear-gradient(110deg,#122b65,#2356d8)}
+html[data-theme="dark"] .newsletter input{background:#f7f9ff;color:#182235}
+html[data-theme="dark"] .mobile-nav{background:#151f30;border-color:#30415a}
+html[data-theme="dark"] .mobile-nav a{color:#edf2fb}
+html[data-theme="dark"] .footer-col a,
+html[data-theme="dark"] .footer-about p,
+html[data-theme="dark"] .footer-bottom{color:#a9b7ca}
+html[data-theme="dark"] .footer-bottom{border-color:#30415a}
+html[data-theme="dark"] .toast{background:#f0f4fb;color:#182235}
+
 </style>
 </head>
 <body>
