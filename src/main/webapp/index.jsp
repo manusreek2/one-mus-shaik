@@ -60,6 +60,44 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* Premium refresh — refined surfaces, stronger hierarchy and accessible interaction states */
+:root{--ink:#202421;--muted:#747d76;--paper:#f5f4ef;--line:#e6e5dc;--brand:#bd624b;--brand2:#a64d39;--shadow:0 18px 55px rgba(31,39,33,.09);--max:1260px}
+body{background:radial-gradient(ellipse at 8% 8%,rgba(213,194,158,.13),transparent 34%),var(--paper)}
+::selection{background:#bd624b;color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d98a70;outline-offset:3px}
+.announcement{padding:14px 14px 13px;background:linear-gradient(105deg,#1b2823,#34443a 55%,#1b2823)}
+.offer-kicker{color:#e9c99a}.offer-headline{font-size:clamp(27px,4.5vw,43px);letter-spacing:-2px}.offer-headline span{color:#e9bd78}.offer-cta{background:#bd624b;padding:9px 18px}
+header{background:rgba(248,247,242,.9);border-bottom-color:rgba(32,36,33,.08)}
+.header{height:78px}.brand{font-size:24px;letter-spacing:-1.4px}.brand i{border-radius:13px;background:linear-gradient(145deg,#c8785e,#a94e3b);box-shadow:0 5px 13px #bd624b35}
+nav{font-size:11px;letter-spacing:.015em}nav a{position:relative;padding:9px 0}nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:var(--brand);transition:right .2s}nav a:hover:after{right:0}
+.search{background:#fffefa;border-color:#e7e4da}.icon-btn{background:#fffefa;transition:transform .2s,background .2s,color .2s}.icon-btn:hover{transform:translateY(-2px)}
+.hero{padding:29px 0 12px}.hero-panel{min-height:525px;border-radius:30px;box-shadow:0 22px 65px rgba(30,40,34,.13);background:#26352e}
+.hero-panel:before{background:linear-gradient(90deg,rgba(17,29,24,.91) 0%,rgba(17,29,24,.72) 42%,rgba(17,29,24,.08) 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center 42%/cover}
+.hero-copy{padding:68px 7.5%}.eyebrow{color:#e8c18a}.hero h1{font-size:clamp(46px,6.3vw,76px);letter-spacing:-4px}.hero h1 span{color:#e9bd78}.hero p{font-size:14px;max-width:445px}.primary{background:linear-gradient(120deg,#c87359,#a94e3b);box-shadow:0 8px 20px rgba(174,82,59,.2)}.primary:hover{background:#a94e3b}
+.benefits{padding:20px 0 30px}.benefit{padding:14px 18px}.benefit i{width:43px;height:43px;border-radius:15px;background:#fff;border:1px solid #eee9df;color:#b65e48}
+.section{padding:49px 0}.section-head{margin-bottom:25px}.kicker{letter-spacing:.19em}.section h2{letter-spacing:-1.5px}.sub{font-size:12px}
+.category{padding:22px 12px 19px;border-radius:19px;background:linear-gradient(155deg,#fff,#fbfaf6)}.category i{width:56px;height:56px;border-radius:18px;background:#f6eee8;color:#b65e48}.category strong{font-size:12px}.category:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(31,39,33,.08);border-color:#d9b5a6}
+.filter{padding:9px 15px}.filter.active,.filter:hover{background:#29372f;border-color:#29372f}.sort{padding:10px 14px}
+.products{gap:19px}.product{border-radius:20px;box-shadow:0 3px 15px rgba(31,39,33,.025)}.photo{height:250px;background:#f0eee8}.photo img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}.product:hover .photo img{transform:scale(1.075)}.tag{box-shadow:0 3px 10px #0000000c;letter-spacing:.05em}.tag.sale{background:#bd624b}.wish{box-shadow:0 3px 12px #00000012;transition:transform .2s,color .2s}.wish:hover{transform:scale(1.08)}.info{padding:15px}.cat{letter-spacing:.16em}.name{font-size:12px;line-height:1.5;min-height:18px}.price{font-size:17px}.add{padding:11px;border-radius:11px;background:#f7f5ef;transition:.2s}.add:hover{background:#29372f;border-color:#29372f}
+.editorial-card{border-radius:23px}.editorial-card:after{background:linear-gradient(0deg,rgba(14,24,20,.82),rgba(14,24,20,0) 76%)}.editorial-copy{left:28px;bottom:26px}.editorial-copy h3{letter-spacing:-.7px}
+.deal{border-radius:25px;background:linear-gradient(125deg,#e8ede4,#e0e9df)}.deal-copy{padding:43px 9%}.deal-copy h2{letter-spacing:-2px}.time{border:1px solid rgba(39,55,44,.07);box-shadow:0 4px 12px #29372f0b}
+.review{border-radius:19px;padding:23px;box-shadow:0 5px 20px rgba(31,39,33,.025)}.review blockquote{font-size:12px}.person{font-size:11px}
+.newsletter{border-radius:25px;background:linear-gradient(115deg,#202b25,#303d34);padding:43px 5%}.newsletter h2{letter-spacing:-.8px}.newsletter input{background:#ffffff12;border-color:#ffffff24}.newsletter input:focus{border-color:#d98a70}
+footer{padding-top:48px}.footer-grid{padding-bottom:35px}.footer-col b{letter-spacing:.04em}
+.toast{border:1px solid #ffffff18;box-shadow:0 12px 35px #0003}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 8%,rgba(88,107,91,.12),transparent 34%),var(--paper)}
+html[data-theme="dark"] header{background:rgba(17,21,27,.92)}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#1b222b;border-color:#303946}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i{background:#302a29;color:#ef947b;border-color:#433a37}
+html[data-theme="dark"] .add{background:#252d37;border-color:#39424e}
+html[data-theme="dark"] .deal{background:linear-gradient(125deg,#26342d,#202b25)}
+html[data-theme="dark"] .time{background:#303b35;border-color:#455248}
+html[data-theme="dark"] .newsletter{background:linear-gradient(115deg,#202b25,#303d34)}
+@media(max-width:720px){.header{height:67px}.hero{padding-top:17px}.hero-panel{min-height:455px;border-radius:23px}.hero-copy{padding:42px 25px}.hero h1{letter-spacing:-2.5px}.section{padding:35px 0}.products{gap:10px}.photo{height:clamp(150px,43vw,220px)}.info{padding:11px}.benefit{padding:10px 4px}.deal-copy{padding:29px 23px}.newsletter{padding:30px 22px}}
+@media(max-width:390px){.hero h1{font-size:40px}}
+@media(prefers-reduced-motion:reduce){.product:hover .photo img{transform:none}}
+
 </style>
 </head>
 <body>
