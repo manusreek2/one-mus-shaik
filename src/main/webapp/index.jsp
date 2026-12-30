@@ -187,10 +187,19 @@ html[data-theme="dark"] .footer-bottom{color:#a9b7ca}
 html[data-theme="dark"] .footer-bottom{border-color:#30415a}
 html[data-theme="dark"] .toast{background:#f0f4fb;color:#182235}
 
+/* Oversized, high-contrast first-order offer */
+.announcement{padding:24px 16px 21px;gap:7px;background:linear-gradient(115deg,#28110f 0%,#7a251b 48%,#28110f 100%);border-bottom:3px solid #f5bd58}
+.offer-kicker{font-size:11px;letter-spacing:.24em;color:#ffe0a1}
+.offer-headline{font:800 clamp(42px,7.5vw,76px)/1.02 Manrope,sans-serif;letter-spacing:-3px;text-shadow:0 4px 24px #0008}
+.offer-headline span{color:#ffd166;text-shadow:0 0 24px #ffcb5a70}
+.offer-cta{font-size:12px;padding:12px 22px;margin-top:8px;background:#ffd166;color:#28110f;box-shadow:0 8px 24px #0005}
+.offer-cta:hover{background:#ffe09a}
+.offer-fineprint{font-size:10px;color:#fff1d6}
+@media(max-width:720px){.announcement{padding:19px 12px 17px}.offer-headline{font-size:clamp(35px,9vw,54px);letter-spacing:-1.8px}.offer-kicker{font-size:9px}.offer-cta{font-size:10px}}
 </style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A SPECIAL WELCOME GIFT FROM NEXUSSHOP</span><strong class="offer-headline"><span>15% OFF</span> YOUR FIRST ORDER</strong><a class="offer-cta" href="#products">SHOP YOUR FIRST ORDER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Enjoy 15% off when you place your first NexusShop order · Welcome offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">EXCLUSIVE FIRST-ORDER OFFER</span><strong class="offer-headline"><span>70% OFF</span> YOUR FIRST ORDER</strong><a class="offer-cta" href="#products">CLAIM YOUR 70% SAVINGS <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Enjoy 70% off your first NexusShop order · Welcome offer</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
