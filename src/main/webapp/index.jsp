@@ -190,7 +190,7 @@ html[data-theme="dark"] .toast{background:#f0f4fb;color:#182235}
 </style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A SPECIAL WELCOME GIFT FROM NEXUSSHOP</span><strong class="offer-headline"><span>25% OFF</span> YOUR FIRST ORDER</strong><a class="offer-cta" href="#products">SHOP YOUR FIRST ORDER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Enjoy 50% off when you place your first NexusShop order · Welcome offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A SPECIAL WELCOME GIFT FROM NEXUSSHOP</span><strong class="offer-headline"><span>15% OFF</span> YOUR FIRST ORDER</strong><a class="offer-cta" href="#products">SHOP YOUR FIRST ORDER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Enjoy 15% off when you place your first NexusShop order · Welcome offer</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
